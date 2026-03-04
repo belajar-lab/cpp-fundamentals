@@ -45,6 +45,16 @@ int main() {
   std::cout << "Short-term: Finish C++ Programming Specialization" << std::endl;
   std::cout << "Long-term: Mastering C++ Programming Language" << std::endl;
 
+  // Why taking this course
+  std::cout << "\nWHY I'M TAKING THIS COURSE" << std::endl;
+  std::cout << "------------------------------------" << std::endl;
+  std::cout << "Understand basic C++ structure, data types, operators, control "
+               "flow, and the compilation process."
+            << std::endl;
+
+  // Closing message
+  std::cout << "\nThank you for reading my introduction!" << std::endl;
+
   // Display footer
   std::cout << "====================================" << std::endl;
 
