@@ -97,7 +97,7 @@ Place this comment below the program description but before the `#include` state
 
 ### Activity 3: Displaying Basic Information
 
-In this activity, you'll use cout statements to display your basic information.
+In this activity, you'll use `cout` statements to display your basic information.
 
 **Step 1**: Inside the main function,
 add code to display your name and current role or occupation.  

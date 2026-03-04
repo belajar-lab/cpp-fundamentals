@@ -17,8 +17,11 @@
 
 // Main function - program execution starts here
 int main() {
-  // Your code will go here
+  // Display greeting with name
+  std::cout << "Hello, my name is Belajar." << std::endl;
 
-  // Return statement
+  // Display current role/occupation
+  std::cout << "I am a Programmer." << std::endl;
+
   return 0;
 }
