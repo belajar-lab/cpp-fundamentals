@@ -212,11 +212,8 @@ Be creative with your formatting!
 
 ```cpp
 // Add a section about favorite programming concepts
-
 // std::cout << "\nTOPICS I'M EXCITED ABOUT" << std::endl;
-
 // std::cout << "------------------------------------" << std::endl;
-
 // Add your code here
 ```
 

@@ -55,6 +55,13 @@ int main() {
   // Closing message
   std::cout << "\nThank you for reading my introduction!" << std::endl;
 
+  // Add a section about favorite programming concepts
+  std::cout << "\nTOPICS I'M EXCITED ABOUT" << std::endl;
+  std::cout << "------------------------------------" << std::endl;
+  std::cout << "* Pointer" << std::endl;
+  std::cout << "* Object Oriented Programming" << std::endl;
+  std::cout << "* Parallelism" << std::endl;
+
   // Display footer
   std::cout << "====================================" << std::endl;
 
