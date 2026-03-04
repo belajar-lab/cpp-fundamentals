@@ -68,15 +68,14 @@ In this activity, you'll add comments to describe what your program does.
 **Step 1**: At the top of your file, add a program description as a multi-line comment.
 
 ```cpp
-/*
-
-- Personal Introduction Program
-- Created by: [Your Name]
-- Date: [Current Date]
--
-- Description: This program displays personal information
-- about myself in a formatted way on the console.
- */
+ /*
+  * Personal Introduction Program
+  * Created by: [Your Name]
+  * Date: [Current Date]
+  *
+  * Description: This program displays personal information
+  * about myself in a formatted way on the console.
+  */
 ```
 
 **Step 2**: Add your own details to the comment, replacing the placeholders.
@@ -88,13 +87,11 @@ you hope to learn in this course.
 Place this comment below the program description but before the `#include` statement.
 
 ```cpp
-/*
-
-- My Learning Goals:
--
-- [Add your learning goals here]
--
-
+/* 
+ * My Learning Goals:
+ * 
+ * [Add your learning goals here]
+ * 
  */
 ```
 
