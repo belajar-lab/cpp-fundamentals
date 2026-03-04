@@ -32,6 +32,19 @@ int main() {
   std::cout << "Hometown: Indonesia" << std::endl;
   std::cout << "Hobby: Tinkering" << std::endl;
 
+  // Educational background section
+  std::cout << "\nEDUCATION" << std::endl;
+  std::cout << "------------------------------------" << std::endl;
+  std::cout << "Degree: Bachelor Degree" << std::endl;
+  std::cout << "School: Sebelas Maret University" << std::endl;
+  std::cout << "Year: 2020" << std::endl;
+
+  // Career goals section
+  std::cout << "\nCAREER GOALS" << std::endl;
+  std::cout << "------------------------------------" << std::endl;
+  std::cout << "Short-term: Finish C++ Programming Specialization" << std::endl;
+  std::cout << "Long-term: Mastering C++ Programming Language" << std::endl;
+
   // Display footer
   std::cout << "====================================" << std::endl;
 
