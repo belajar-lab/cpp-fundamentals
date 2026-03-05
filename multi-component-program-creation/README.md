@@ -163,3 +163,43 @@ int fact3 = 0;
  cout << "Interesting Fact 2: " << (fact2 ? "Yes" : "No") << endl;
  cout << "Interesting Fact 3: " << fact3 << endl;
 ```
+
+## Activity 4: Component 2 - Formatted Numeric Output
+
+For the second component, you'll learn to format numbers using the `iomanip` header.
+
+**Step 1**: Add code for Component 2:
+
+```cpp
+// Component 2: Formatted numeric output
+cout << "---------- COMPONENT 2: FORMATTED NUMBERS ---------" << endl;
+
+// Create numeric variables
+double pi = 3.14159265358979323846;
+double e = 2.71828182845904523536;
+double goldenRatio = 1.61803398874989484820;
+
+// Display with different precision
+cout << "Default display:" << endl;
+cout << "Pi = " << pi << endl;
+cout << "e = " << e << endl;
+cout << "Golden Ratio = " << goldenRatio << endl << endl;
+
+cout << "With 2 decimal places:" << endl;
+cout << fixed << setprecision(2);
+cout << "Pi = " << pi << endl;
+cout << "e = " << e << endl;
+cout << "Golden Ratio = " << goldenRatio << endl << endl;
+
+cout << "With 6 decimal places:" << endl;
+cout << fixed << setprecision(6);
+cout << "Pi = " << pi << endl;
+cout << "e = " << e << endl;
+cout << "Golden Ratio = " << goldenRatio << endl << endl;
+
+// Reset formatting
+cout.unsetf(ios::fixed);
+cout << setprecision(6);
+```
+
+**Step 2**: Compile and run your code to see how the numeric formatting works.
