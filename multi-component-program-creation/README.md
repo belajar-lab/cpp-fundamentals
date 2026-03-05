@@ -61,9 +61,9 @@ The namespace feature helps organize code and avoid naming conflicts.
 
 ```cpp
 // Include necessary headers
-# include <iostream>  // For input/output operations
-# include <iomanip>   // For output formatting
-# include <string>    // For string data type
+#include <iostream>  // For input/output operations
+#include <iomanip>   // For output formatting
+#include <string>    // For string data type
 ```
 
 **Step 3**: Add the standard namespace declaration:  
@@ -87,3 +87,33 @@ Add comments explaining what each header is used for.
 // #include <header1>  // For...
 // #include <header2>  // For...
 ```
+
+## Activity 2: Creating the Main Program Structure
+
+Next,
+you'll set up the main function and create a basic structure for your program.
+
+**Step 1**: Create the main function with sections for different components:
+
+```cpp
+int main() {
+    // Program title and introduction
+    cout << "================================================" << endl;
+    cout << "           MULTI-COMPONENT PROGRAM              " << endl;
+    cout << "================================================" << endl;
+    cout << "This program demonstrates using multiple headers" << endl;
+    cout << "and formatting techniques in C++." << endl << endl;
+    
+    // Component 1: Basic information display
+    
+    // Component 2: Formatted numeric output
+    
+    // Component 3: Table display
+    
+    // Program end
+    cout << "\nProgram execution completed." << endl;
+    return 0;
+}
+```
+
+**Step 2**: Compile and run your code to ensure it works correctly so far.
