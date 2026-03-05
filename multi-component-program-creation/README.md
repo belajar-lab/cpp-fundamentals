@@ -234,7 +234,9 @@ cout << left << setw(15) << "bool" << right << setw(20) << sizeof(bool)
 
 ### PRACTICE CHALLENGE 3
 
-Add two more data types to the table. Research their sizes and value ranges and add them to the table using the same formatting.
+Add two more data types to the table. 
+Research their sizes and value ranges and 
+add them to the table using the same formatting.
 
 ```cpp
   // Add more rows to the table for additional data types
@@ -243,3 +245,66 @@ Add two more data types to the table. Research their sizes and value ranges and 
   // cout << left << setw(15) << "data_type2" << right << setw(20)
   //      << sizeof(data_type2) << left << setw(20) << "  value range" << endl;
 ```
+
+## Activity 6: Create Custom Component
+
+Now that you've seen various techniques, 
+create your own custom component that demonstrates your creativity.
+
+**Step 1**: Add a fourth component with your custom content:
+
+```cpp
+// Component 4: Custom component - Program information
+cout << "\n------------- COMPONENT 4: PROGRAM INFO ------------" << endl;
+
+// Get current date/time info (simulated)
+string currentDate = "2023-08-15";
+string userName = "C++ Learner";
+int linesOfCode = 75;
+
+// Format and display program information
+cout << "Program: Multi-Component Example" << endl;
+cout << "Author: " << userName << endl;
+cout << "Date: " << currentDate << endl;
+cout << "Code Statistics:" << endl;
+cout << " - Lines of code: " << linesOfCode << endl;
+cout << " - Header files: 3" << endl;
+cout << " - Components: 4" << endl;
+
+// Display a progress bar (simulated)
+cout << "Completion: [";
+int progress = 80; // 80% complete
+// A loop allows something to happen over and over again 
+for (int i = 0; i < 20; i++) {
+    if (i < progress/5) cout << "=";
+    else cout << " ";
+}
+cout << "] " << progress << "%" << endl;
+```
+
+## 🎯 Complete Program
+
+By now, you should have a complete multi-component program that 
+demonstrates multiple header files, namespace usage, and 
+various output formatting techniques. 
+Make sure all components work together properly. 
+
+## 🤔 Reflection Questions
+
+1. How does using multiple header files enhance the functionality of your programs?
+1. Why is proper formatting important when displaying information to users?
+1. How might you extend this program to include more interactive components?
+1. What are the advantages of organizing your code into logical components?
+
+## 🌟 Bonus Challenge
+
+If you're feeling adventurous, try implementing one or more of these enhancements:
+- Add a component that uses mathematical functions from the `<cmath>` header
+- Create a component that displays a simple animation using loops and timing
+- Implement a component that formats and displays a simple CSV dataset
+
+## 📚 Additional Resources
+
+- [C++ Header Files Documentation](http://www.cplusplus.com/doc/tutorial/files/)
+- [C++ I/O Manipulators Reference](http://www.cplusplus.com/reference/iomanip/)
+- [C++ Standard Library Overview](http://www.cplusplus.com/reference/)
