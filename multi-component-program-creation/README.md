@@ -117,3 +117,49 @@ int main() {
 ```
 
 **Step 2**: Compile and run your code to ensure it works correctly so far.
+
+## Activity 3: Component 1 - Basic Information Display
+
+In this section, you'll create a component that displays basic information
+using string variables.
+
+**Step 1**: Add code for Component 1:
+
+```cpp
+// Component 1: Basic information display
+cout << "------------- COMPONENT 1: BASIC INFO -------------" << endl;
+
+// Create variables to store information
+/*
+A string is a sequence of characters 
+A variable is a storage location that holds a value
+*/
+string name = "C++ Programming";
+string version = "C++17";
+string creator = "Bjarne Stroustrup";
+int yearCreated = 1985;
+
+// Display the information
+cout << "Language: " << name << endl;
+cout << "Version: " << version << endl;
+cout << "Creator: " << creator << endl;
+cout << "Year Created: " << yearCreated << endl << endl;
+```
+
+### PRACTICE CHALLENGE 2
+
+Extend Component 1 by adding three more facts about C++
+using appropriate variable types.
+Display these facts with descriptive labels.
+
+```cpp
+// Add more variables and facts about C++
+string fact1 = "";
+bool fact2 = true;
+int fact3 = 0;
+
+// Display additional facts
+ cout << "Interesting Fact 1: " << fact1 << endl;
+ cout << "Interesting Fact 2: " << (fact2 ? "Yes" : "No") << endl;
+ cout << "Interesting Fact 3: " << fact3 << endl;
+```

@@ -19,6 +19,33 @@ int main() {
   cout << "and formatting techniques in C++." << endl << endl;
 
   // Component 1: Basic information display
+  cout << "------------- COMPONENT 1: BASIC INFO -------------" << endl;
+
+  // Create variables to store information
+  /*
+  A string is a sequence of characters
+  A variable is a storage location that holds a value
+  */
+  string name = "C++ Programming";
+  string version = "C++17";
+  string creator = "Bjarne Stroustrup";
+  int yearCreated = 1985;
+
+  // Display the information
+  cout << "Language: " << name << endl;
+  cout << "Version: " << version << endl;
+  cout << "Creator: " << creator << endl;
+  cout << "Year Created: " << yearCreated << endl << endl;
+
+  // Add more variables and facts about C++
+  string fact1 = "C++ Supports Both Procedural and Object-Oriented Programming";
+  bool fact2 = true;
+  int fact3 = 0;
+
+  // Display additional facts
+  cout << "Interesting Fact 1: " << fact1 << endl;
+  cout << "Interesting Fact 2: " << (fact2 ? "Yes" : "No") << endl;
+  cout << "Interesting Fact 3: " << fact3 << endl;
 
   // Component 2: Formatted numeric output
 
