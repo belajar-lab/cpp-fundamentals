@@ -45,20 +45,84 @@ int main() {
 }
 ```
 
-Think about:
+**Think about:**
 
 - What specific functions does `#include <iostream>` provide?
 - How does the compiler react when it can't find `std::cout`?
 
-Try this modification:
+**Try this modification:**
 
 - Change `std::cout` to just `cout` (without the include) - what happens?
 - Add `using namespace std;` after the include and change to `cout` -
   how does this fix it?
 
-## ✅ Success Checklist
+### ✅ Success Checklist Task 1
 
 - Program fails to compile without `#include <iostream>`
 - Error message mentions undefined `std::cout` or similar
 - Program compiles successfully when include is restored
 - You understand the role of preprocessor directives
+
+## Task 2: Examine Function Structure and Syntax
+
+Now investigate what happens when you modify the `main()` function structure and
+introduce syntax errors.
+
+### 🔍 Practice Task 2
+
+1. **Change `int main()` to `double main()`** and compile
+1. Note the specific error about function signature
+1. **Restore to int `main()` and remove the semicolon** after the `cout` statement
+1. Compile and observe the syntax error message
+1. **Try placing `std::cout << "Outside function";` before the `main()` function**
+1. Compile and see what happens with code outside functions
+
+### 💻 Code Task 2
+
+```cpp
+#include <iostream>
+int main() {
+    std::cout << "Testing program structure" << std::endl;
+    return 0;
+}
+```
+
+**Experiment with these variations:**
+
+- What if you forget the `return 0;` statement?
+- What happens if you use mismatched `{` and `}`?
+- Test each change individually, then fix it before trying the next one.
+
+### ✅ Success Checklist Task 2
+
+- Compiler rejects `double main()` with a specific error about the entry point
+- Missing a semicolon produces a clear syntax error message
+- Code outside the `main()` function fails to compile
+- You can identify and fix common structural errors
+
+## 💡 Key Points
+
+- **Preprocessor Directives**: **`#include`** statements must appear before
+  any code that uses their functionality—they literally include other files' contents
+- **Main Function Signature**: C++ require `int main()` as the program entry point;
+  the compiler looks for this exact signature
+- **Code Organization**: Executable statements must be inside functions;
+  C++ needs a clear structure to determine execution flow
+- **Syntax Precision**: Missing semicolons, braces, or other punctuation will
+  prevent compilation—the compiler needs exact syntax to understand your intent
+
+## ❗ Common Mistakes to Avoid
+
+- Assuming the program will work without essential includes like `<iostream>`
+- Changing the `main()` function signature without understanding its special role
+- Placing executable code outside of functions
+- Ignoring compiler error messages instead of reading them carefully for clues
+
+## 🚀 Next Steps
+
+Excellent detective work!
+You've discovered how C++ program structure works by breaking it and fixing it.
+This hands-on approach to understanding error messages and
+structural requirements will serve you well as you build more complex programs.
+Next, you'll learn about variables and data types, where
+proper structure becomes even more important for managing program data effectively.
