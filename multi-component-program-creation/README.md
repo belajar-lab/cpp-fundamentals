@@ -203,3 +203,43 @@ cout << setprecision(6);
 ```
 
 **Step 2**: Compile and run your code to see how the numeric formatting works.
+
+## Activity 5: Component 3 - Table Display
+
+The third component will demonstrate how to create a formatted table
+using `setw` and alignment.
+
+**Step 1**: Add code for Component 3:
+
+```cpp
+// Component 3: Table display
+cout << "------------- COMPONENT 3: TABLE DATA ------------" << endl;
+
+// Set up table header
+// setw sets the field width for the next output
+cout << left << setw(15) << "Data Type" << setw(20) << "Size (bytes)"
+     << setw(20) << "Value Range" << endl;
+cout << string(55, '-') << endl;
+
+// Table rows
+cout << left << setw(15) << "int" << right << setw(20) << sizeof(int) << left
+     << setw(20) << "  -2^31 to 2^31-1" << endl;
+cout << left << setw(15) << "double" << right << setw(20) << sizeof(double)
+     << left << setw(20) << "  ±1.7e^308" << endl;
+cout << left << setw(15) << "char" << right << setw(20) << sizeof(char)
+     << left << setw(20) << "  -128 to 127" << endl;
+cout << left << setw(15) << "bool" << right << setw(20) << sizeof(bool)
+     << left << setw(20) << "  true or false" << endl;
+```
+
+### PRACTICE CHALLENGE 3
+
+Add two more data types to the table. Research their sizes and value ranges and add them to the table using the same formatting.
+
+```cpp
+  // Add more rows to the table for additional data types
+  // cout << left << setw(15) << "data_type1" << right << setw(20)
+  //      << sizeof(data_type1) << left << setw(20) << "  value range" << endl;
+  // cout << left << setw(15) << "data_type2" << right << setw(20)
+  //      << sizeof(data_type2) << left << setw(20) << "  value range" << endl;
+```
