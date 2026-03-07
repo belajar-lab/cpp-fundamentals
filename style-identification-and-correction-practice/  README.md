@@ -75,3 +75,78 @@ return 0;
 - You understand why each violation makes code harder to read
 - The original code compiles and runs successfully
 - You can explain what naming conventions should be used
+
+## Task 2: Transform the code
+
+Now fix the style violations you identified and 
+add proper documentation to make this code professional-quality.
+
+### 🔍 Practice
+
+1. **Fix naming conventions**:
+
+   - Change `calc` to proper PascalCase for the class
+   - Use descriptive camelCase names for variables 
+     (not just `x`, `y`, `res`)
+   - Choose a better name for the `domath()` function
+
+2. **Apply proper formatting**:
+
+   - Add consistent 4-space indentation
+   - Include spaces around operators (=, +, <<, >)
+   - Place braces consistently 
+     (opening brace on same line or new line, but be consistent)
+
+3. **Add meaningful comments**:
+
+   - Add a comment explaining what the class does
+   - Comment the logic inside the function
+   - Avoid redundant comments that just restate the code
+
+4. **Improve the structure**:
+
+   - Add proper spacing between logical sections
+   - Ensure consistent formatting throughout
+   - Test your refactored code to ensure it still produces the same output.
+
+### 💻 Code
+
+```cpp
+// Start with the same poorly styled code and transform it
+#include<iostream>
+using namespace std;
+class calc{
+public:
+int x,y;
+void domath(){
+// Your improved version goes here
+```
+
+### ✅ Success Checklist
+
+- Class uses PascalCase naming (e.g., `Calculator`)
+- Variables use descriptive camelCase names
+- Consistent 4-space indentation throughout
+- Proper spacing around all operators
+- Meaningful comments that explain purpose, not just actions
+- Code still compiles and produces identical output
+
+## 💡 Key Points
+
+- **Naming Conventions**: Classes use PascalCase, 
+  variables and functions use camelCase, constants use ALL_CAPS
+- **Spacing and Formatting**: Consistent indentation and 
+  spacing around operators dramatically improve readability
+- **Meaningful Comments**: Comments should explain "why" something is done,
+  not just "what" is being done
+- **Professional Standards**: Following style guides like 
+  Google's C++ Style Guide ensures consistency across teams
+
+## ❗ Common Mistakes to Avoid
+
+- Using single-letter variable names like `x`, `y`, `res` 
+  instead of descriptive names
+- Forgetting spaces around operators (writing `x+y` instead of `x + y`)
+- Adding redundant comments that just repeat the code
+- Mixing different indentation styles within the same file
+- Using generic names like `domath()` instead of specific function names
