@@ -14,6 +14,12 @@
 
 ### Code Style and Documentation
 
-- [Reading: C++ Style Conventions and Documentation Standard](reading/c-style-conventions-and-documentation-standards.md)
+- [Reading: C++ Style Conventions and Documentation Standard](readings/c-style-conventions-and-documentation-standards.md)
 - [Style Identification and Correction Practice](style-identification-and-correction-practice/README.md)
-- [TODO!: Code Refactoring for Professional Standars](code-refactoring-for-professional-standards/README.md)
+- TODO!: [Code Refactoring for Professional Standars](code-refactoring-for-professional-standards/README.md)
+
+## Module 2: Data Types and Variables in C++
+
+### Fundamental Data Types
+
+- [Reading: Primitive Data Types, Memory, and Value Ranges](readings/primitive-data-types-memory-and-value-ranges.md)
